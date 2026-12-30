@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فرح أحمد ومريم</title>
+<meta name="claude:search" content="دعوة فرح عربية لأحمد ومريم. فيها زر لتشغيل موسيقى، وأبيات شعر، وموعد الفرح وعد تنازلي. تصميم كحلي وذهبي.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--night:#9d2f5b;--paper:#fff0f5;--ink:#4a1730;--gold:#ffd3e2;--rose:#b8325f}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#2a0f1c;--ink:#ffe8f0;--rose:#ff9fbe}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:1.25rem/2 Amiri,serif;text-align:center;padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2,.big{font-family:'Aref Ruqaa',Amiri,serif;line-height:1.5}
+header{background:var(--night);color:#fff;min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.2rem;padding:calc(2rem + env(safe-area-inset-top,0px)) 1rem 2rem;border-radius:0 0 50% 50%/0 0 8% 8%}
+.arch{border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:8px;border-radius:50% 50% 8px 8px/30% 30% 8px 8px;padding:5rem 1.5rem 2.5rem;width:min(100%,24rem)}
+h1{font-size:clamp(3rem,15vw,4.5rem);color:var(--gold)}
+button{font:700 1.2rem 'Aref Ruqaa',serif;background:var(--gold);color:var(--night);border:0;border-radius:99px;padding:.7rem 2rem;cursor:pointer}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+section{max-width:36rem;margin:auto;padding:3.5rem 1.2rem}
+h2{color:var(--rose);font-size:2rem;margin-bottom:1rem}
+.poem p{margin-bottom:1.2rem}
+.big{font-size:1.8rem}
+.count{display:flex;justify-content:center;gap:1.5rem;margin-top:1.5rem}
+.count b{display:block;font-size:2.2rem;color:var(--rose)}
+hr{border:0;border-top:1px solid var(--gold);width:40%;margin:auto}
+#cover{position:fixed;inset:0;z-index:5;background:#f7b6cb;color:#4a1730;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.5rem;transition:transform 1s ease,visibility 1s}
+#cover.open{transform:translateY(-100%);visibility:hidden}
+#cover button{background:#9d2f5b;color:#fff;animation:beat 1.4s ease-in-out infinite}
+.card h1{animation:float 4s ease-in-out infinite}
+.petal{position:fixed;top:-20px;width:12px;height:16px;border-radius:80% 0 80% 0;background:#f58fb0;opacity:.75;pointer-events:none;z-index:6;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
+@keyframes beat{50%{transform:scale(1.08)}}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+header{background:none;color:var(--ink);min-height:0;border-radius:0;padding:2rem 1rem}
+.card{position:relative;width:min(100%,27rem);padding:3.5rem 1.5rem;background:linear-gradient(160deg,#fff7fa,#ffd9e6);color:#6b1d40;border-radius:200px 200px 14px 14px;border:3px double #b8325f;outline:2px solid #e98aab;outline-offset:8px;box-shadow:0 20px 40px #9d2f5b40}
+.card i{position:absolute;width:44px;height:44px;border:solid #b8325f;border-width:3px 0 0 3px;border-radius:14px 0 0 0;bottom:10px;left:10px;transform:rotate(-90deg)}
+.card i:nth-child(2){left:auto;right:10px;transform:rotate(180deg)}
+.card i:nth-child(3){top:45%;bottom:auto;left:8px;width:12px;height:12px;border-width:3px;transform:rotate(45deg);border-radius:0}
+.card i:nth-child(4){top:45%;bottom:auto;left:auto;right:8px;width:12px;height:12px;border-width:3px;transform:rotate(45deg);border-radius:0}
+.card h1{color:#b8325f}.card h1 span{display:block;font-size:.5em}
+.orn{display:block;width:12rem;margin:.6rem auto;fill:none;stroke:#d0587f;stroke-width:2}
+a{color:var(--rose)}
+.poem{padding-top:calc(3rem + env(safe-area-inset-top,0px))}
+</style>
+</head>
+<body>
+<div id="cover"><p class="big">دعوة فرح أحمد ومريم</p><button id="open">افتح الدعوة</button></div>
+
+
+<section class="poem">
+ <h2>من القلب للقلب</h2>
+ <p>يا ليلةً طالَ انتظارُ ضيائِها<br>جاءت تزفُّ إلى القلوبِ هناها</p>
+ <p>قلبانِ كانا في الدروبِ تفرُّقًا<br>فاليومَ ضمَّهما الهوى ورعاها</p>
+ <p>فتعالَوا افرحوا معنا بليلةِ عمرِنا<br>لا تكملُ الأفراحُ دونَ سناكمُ</p>
+<svg class="orn" viewBox="0 0 200 30" aria-hidden="true"><path d="M5 15H70M130 15h65M70 15c10-18 22 0 30 0s20-18 30 0c-10 18-22 0-30 0s-20 18-30 0z"/><circle cx="100" cy="15" r="4"/></svg><button id="play" aria-pressed="false">شغّل الزفة</button><p><a href="https://www.youtube.com/results?search_query=%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A7%D9%84%D8%AC%D8%B3%D9%85%D9%8A%20%D8%A7%D8%AF%D8%AE%D9%84%D9%8A%20%D8%B9%D9%85%D8%B1%D9%8A" target="_blank" rel="noopener">اسمع «ادخلي عمري» لحسين الجسمي على يوتيوب</a></p></section>
+<header>
+ <div class="card">
+  <i></i><i></i><i></i><i></i>
+  <p>بسم الله الرحمن الرحيم</p><svg class="orn" viewBox="0 0 200 30" aria-hidden="true"><path d="M5 15H70M130 15h65M70 15c10-18 22 0 30 0s20-18 30 0c-10 18-22 0-30 0s-20 18-30 0z"/><circle cx="100" cy="15" r="4"/></svg>
+  <h1>أحمد<span>و</span>مريم</h1><svg class="orn" viewBox="0 0 200 30" aria-hidden="true"><path d="M5 15H70M130 15h65M70 15c10-18 22 0 30 0s20-18 30 0c-10 18-22 0-30 0s-20 18-30 0z"/><circle cx="100" cy="15" r="4"/></svg>
+  <p>يتشرفان بدعوتكم لحضور فرحهما</p>
+ </div>
+</header>
+<hr>
+<section>
+ <h2>المعاد والمكان</h2>
+ <p class="big">الخميس ١٥ أبريل ٢٠٢٧</p>
+ <p>الساعة ٨ مساءً<br>قاعة اللؤلؤة، القاهرة</p>
+ <div class="count" id="count"></div>
+</section>
+<hr>
+<section><p class="big">وجودكم هو أحلى هدية</p></section>
+<script>
+// لحن أصلي على مقام قريب من الحجاز مع إيقاع مقسوم
+let ctx,timer,step=0,next=0;
+const mel=[62,63,66,67,69,0,67,66, 67,69,70,69,67,66,63,0, 66,67,66,63,62,0,63,66, 67,66,63,63,62,0,62,0];
+function tone(f,t,d,type,v,end){
+ const o=ctx.createOscillator(),g=ctx.createGain();
+ o.type=type;o.frequency.setValueAtTime(f,t);
+ if(end)o.frequency.exponentialRampToValueAtTime(end,t+d);
+ g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);
+ o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+d);
+}
+function tick(){
+ while(next<ctx.currentTime+.2){
+  const n=mel[step%mel.length],b=step%8;
+  if(n)tone(440*2**((n-69)/12),next,.35,'triangle',.18);
+  if(b==0||b==4)tone(130,next,.2,'sine',.4,50);
+  if(b==1||b==3||b==6)tone(900,next,.06,'square',.04);
+  next+=.27;step++;
+ }
+}
+const btn=document.getElementById('play');
+btn.onclick=()=>{
+ if(timer){clearInterval(timer);timer=null;ctx.close();btn.textContent='شغّل الزفة';btn.setAttribute('aria-pressed','false');return}
+ ctx=new (window.AudioContext||window.webkitAudioContext)();step=0;next=ctx.currentTime+.05;
+ timer=setInterval(tick,50);btn.textContent='وقّف الزفة';btn.setAttribute('aria-pressed','true');
+};
+const wedding=new Date('2027-04-15T20:00:00+02:00');
+function count(){
+ const s=Math.max(0,(wedding-Date.now())/1000);
+ document.getElementById('count').innerHTML=[[s/86400,'يوم'],[s/3600%24,'ساعة'],[s/60%60,'دقيقة']].map(([v,l])=>`<div><b>${Math.floor(v).toLocaleString('ar-EG')}</b>${l}</div>`).join('');
+}
+document.getElementById('open').onclick=()=>{document.getElementById('cover').classList.add('open');if(!timer)btn.click()};
+for(let i=0;i<22;i++){const e=document.createElement('i');e.className='petal';e.style.left=Math.random()*100+'vw';e.style.animationDuration=6+Math.random()*7+'s';e.style.animationDelay=-Math.random()*12+'s';document.body.append(e)}
+count();setInterval(count,30000);
+</script>
+</body>
+</html>
